@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(270deg,#ff6ec4,#7873f5,#42e695,#ff9a9e);
+background-size:800% 800%;
+animation:gradientMove 12s ease infinite;
+color:white;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* NAVIGATION */
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:rgba(0,0,0,0.4);
+padding:15px;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:yellow;
+transform:scale(1.1);
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:140px 20px 80px;
+}
+
+/* PROFILE IMAGE 300x300 */
+
+.profile-pic{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid rgba(255, 255, 255, 0);
+margin-bottom:20px;
+animation:fadeIn 2s ease;
+}
+
+header h1{
+font-size:50px;
+animation:slideDown 2s ease;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+opacity:0.9;
+}
+
+@keyframes slideDown{
+from{
+transform:translateY(-50px);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+h2{
+font-size:35px;
+margin-bottom:20px;
+}
+
+.about{
+max-width:700px;
+margin:auto;
+font-size:18px;
+font-size: larger;
+text-align: justify;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:20px;
+}
+
+.skill{
+background:rgba(255,255,255,0.2);
+padding:12px 25px;
+border-radius:25px;
+transition:0.3s;
+}
+
+.skill:hover{
+background:white;
+color:black;
+transform:scale(1.1);
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:30px;
+}
+
+.project{
+width:350px;
+padding:75px;
+background:rgba(0,0,0,0.4);
+border-radius:15px;
+transition:0.4s;
+}
+.project a{
+display:inline-block;
+margin-top:15px;
+padding:8px 18px;
+background:white;
+color:black;
+text-decoration:none;
+border-radius:20px;
+font-size:14px;
+transition:0.3s;
+}
+
+.project a:hover{
+background:yellow;
+transform:scale(1.05);
+}
+
+.project:hover{
+transform:translateY(-10px) scale(1.05);
+background:rgba(0,0,0,0.7);
+}
+
+/* CONTACT */
+
+.contact{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.contact a{
+padding:12px 25px;
+background:white;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.contact a:hover{
+background:yellow;
+transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.4);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+
+<img src="WhatsApp Image 2026-03-08 at 9.01.50 PM.jpeg" class="profile-pic" alt="My Photo">
+
+<h1>👋 Hello, I'm BOOPALAN N</h1>
+<p>Web Developer |Java Developer|Backend Developer</p>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<p class="about">
+I am a Computer Science Engineering student passionate about technology and web development.  
+I have knowledge of HTML, CSS, Java, and MySQL.  
+I enjoy building responsive and user-friendly websites.  
+I am always eager to learn new programming skills and technologies.  
+I like solving problems and improving my coding abilities.  
+My goal is to become a skilled software developer and build innovative applications.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Java</div>
+<div class="skill">MySQL</div>
+<div class="skill">JDBC</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+
+<div class="project">
+<h3>RENT OF VEHICLES PROJECT</h3>
+<p style="text-align: inherit;">This system allows users to view available vehicles, 
+    rent vehicles, and return them after use. All rental information, 
+    vehicle details, and customer data are stored in the MySQL database. 
+    JDBC enables smooth Java-database interaction.</p>
+    <a href="https://github.com/bala2k6/RENT-OF-VEHICLE.git" target="_blank">
+View Project
+</a>
+</div>
+
+<div class="project">
+<h3>PERSONAL PORTFOLIO</h3>
+<p style="text-align: inherit;">Clean, responsive portfolio design built with HTML, CSS, and smooth animations.
+     Modern gradients, hover effects, and professional layout.</p>
+<a herf="" target="_blank">
+View Project
+</a>
+</div>
+</div>
+
+
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<p>📧 Email: boopalann12345@gmail.com</p>
+<p>📱 Phone: +91 9042373023</p>
+
+<div class="contact">
+
+<a href="https://www.linkedin.com/in/boopalan-n-126441297/" target="_blank">
+LinkedIn
+</a>
+
+<a href="https://www.instagram.com/boopalan____________/" target="_blank">
+
+
+Instagram
+</a>
+
+<a href="tel:+91 9042373023">
+Call Me
+</a>
+
+<a href="mailto:boopalann12345@gmail.com" onclick="sendMessage()">
+Send Message
+</a>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+function sendMessage(){
+alert("Thanks for contacting me! I will reply soon.");
+}
+
+/* Navbar shadow on scroll */
+
+window.addEventListener("scroll", function(){
+
+const nav = document.querySelector("nav");
+
+if(window.scrollY > 50){
+nav.style.boxShadow = "0 4px 10px rgba(0,0,0,0.4)";
+}
+else{
+nav.style.boxShadow = "none";
+}
+
+});
+
+</script>
+
+</body>
+</html>
